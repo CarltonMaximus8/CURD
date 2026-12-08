@@ -80,14 +80,15 @@ urlpatterns = [
 # OUTPUT:
 
 ### Home Page:
-![alt text](<Screenshot 2026-12-02 194907.png>)
-!
+<img width="882" height="811" alt="image" src="https://github.com/user-attachments/assets/3f0bda6b-42fd-4ac4-84fd-a0d5dfee502b" />
+
 
 ### Update Student:
-![alt text](<Screenshot 2026-12-02 195748.png>)
+<img width="880" height="737" alt="image" src="https://github.com/user-attachments/assets/35fe827c-75b8-475a-ba60-0f67caef73fd" />
 
 
 ### Aftet delete:
-![alt text](image.png)
+<img width="877" height="863" alt="image" src="https://github.com/user-attachments/assets/1378805d-03c6-4bce-8452-0c30b77ababa" />
+
 ## RESULT:
 The CRUD (Create, Read, Update and Delete) web application using Django and HTML was developed and executed successfully.
