@@ -1,7 +1,7 @@
 # Ex 03 - CRUD Web Application using Django and HTML
 ## DATE:02-12-2026
 ## AIM:
-To develop a simple CRUD (Create, Read, Update, and Delete) web application using Django and HTML to manage student records.
+To develop a simple CRUD (Create, Read, Update, and Delete) web application using Djaango and HTML to manage student records.
 
 ## PROCEDURE:
 1. Fork and clone the GitHub repository.
